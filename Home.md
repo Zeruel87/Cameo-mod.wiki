@@ -7,7 +7,7 @@ General:
 * [Challenge factions](https://github.com/Zeruel87/Cameo-mod/wiki/Challenge-factions)
 
 Mechanics:
-* [General's Promotions](https://github.com/Zeruel87/Cameo-mod/wiki/Generals-Promotions)
+* [General's Promotions](https://github.com/Zeruel87/Cameo-mod/wiki/General's-Promotions)
 * [Mind control](https://github.com/Zeruel87/Cameo-mod/wiki/Mind-control)
 * [Propaganda](https://github.com/Zeruel87/Cameo-mod/wiki/Propaganda)
 
