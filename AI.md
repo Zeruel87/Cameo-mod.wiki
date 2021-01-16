@@ -1,0 +1,8 @@
+Cameo has 4 bots for an enjoyable PvE experience:
+* Easy - no bonuses
+* Medium - increased income from harvesting (10% per conyard)
+* Hard - increased income from harvesting (20% per conyard), receives 100 cash every 400 ticks per conyard, uses preloaded transports and Force Shield power
+* Brutal - increased income from harvesting (30% per conyard), receives 200 cash every 400 ticks per conyard, uses even more lethal preloaded transports, uses Force Shield and Chronoshift powers
+* Air-Naval - uses aerial, naval, amphibious, and hovering units only (for island maps), uses Brutal AI's preloaded transports
+
+In addition, all bots can use all support powers, [deploy](https://github.com/Zeruel87/Cameo-mod/wiki/Deploying) most combat units to make full use of their abilities, purchase [addons](https://github.com/Zeruel87/Cameo-mod/wiki/Addons) for most applicable units, and will attempt to purchase all [upgrades](https://github.com/Zeruel87/Cameo-mod/wiki/Upgrades) and [General's Powers](https://github.com/Zeruel87/Cameo-mod/wiki/General's-Promotions), [capture](https://github.com/Zeruel87/Cameo-mod/wiki/Capturing) any base and [tech](https://github.com/Zeruel87/Cameo-mod/wiki/Tech-structures) building with engineers, delay teching up until a certain amount of time into the game, and expand to at least 3 construction yards or command centers. The AI will form squads with around 5 units and so attacks frequently.
