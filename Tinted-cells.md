@@ -1,0 +1,3 @@
+**Tinted cells** are used to simulate radioactivity, dealing damage to units standing in affected cells. Due to engine limitations, deaths from tinted cells can not be tracked for player statistics, and will always indiscriminately damage actors regardless of ownership.
+
+The two radiation types currently used in Cameo are RA2 and Generals radiation which only differ visually (green vs orange). The only ground unit immune to radiation is the Desolator.
