@@ -1,0 +1,5 @@
+The Cameo Manage Content screen should provide freeware downloads for Tiberian Dawn, Red Alert, and Tiberian Sun (including Firestorm) music. Music from original discs and other games should be installed based on this [guide on manual installation of OpenRA content](https://gist.github.com/abcdefg30/a4fe1110c2727c3960e340ae2ce45bc0). The subfolder for Cameo content is `cameo`.
+
+For original Westwood games: you should create a `music` folder and within it subfolders `ra`, `ts`, and `ra2`. Copy or drag the music MIX files for each game into their respective folders (e.g. `theme.mix` to `Content/cameo/music/ra2`). TD's `scores.mix` should be placed directly in the `cameo` folder.
+
+Cameo offers downloads for the soundtracks of other games featured in the mod [here](https://www.moddb.com/mods/cameo/addons). Please note that the instructions on the download page are deprecated; you should put the files in `Content/cameo/music` in all circumstances and **not** anywhere in the `bits` folder of the mod directory.
