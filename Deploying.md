@@ -8,7 +8,7 @@ Units with deploy abilities:
 * RA2 Allies
   * GI and Guardian GI: Fortify with sandbags/barricades to increase firepower
 * RA2 Soviets
-  * Desolator: Irradiates surrounding area
+  * Desolator: Irradiates surrounding area (see [tinted cells](https://github.com/Zeruel87/Cameo-mod/wiki/Tinted-cells))
 * GLA
   * Toxin Tractor: Contaminates surrounding area
   * Scud Launcher: toggle between explosive and toxin warheads
